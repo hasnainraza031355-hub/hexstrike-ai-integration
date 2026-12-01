@@ -1,0 +1,15 @@
+hexstrike-ai-integration/
+│
+├── README.md
+├── LICENSE
+├── requirements.txt
+├── .gitignore
+│
+├── gateway/
+│   └── gateway.py
+│
+├── config/
+│   └── tools.json
+│
+└── docs/
+    └── setup.md
